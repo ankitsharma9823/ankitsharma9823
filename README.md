@@ -94,7 +94,7 @@
   <a href="https://www.linkedin.com/in/ankit-sharma-1aa523386/">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
   </a>&nbsp;&nbsp;
-  <a href="https://wa.me/2279823182763">
+  <a href="https://wa.me/9979823182763">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" />
   </a>&nbsp;&nbsp;
   <a href="mailto:sharmaankit15826@gmail.com">
